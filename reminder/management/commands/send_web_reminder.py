@@ -13,7 +13,7 @@ from bartenders.models import (
 from fredagscafeen.email import send_template_email
 from reminder.management.commands._private import BaseCommand
 
-WEEKS_TO_CONSIDER_SOON = 4
+WEEKS_TO_CONSIDER_SOON = 6
 
 
 class Command(BaseCommand):
