@@ -4,7 +4,7 @@
 #
 #    pip-compile requirements.in
 #
-amqp==5.3.1
+amqp==5.4.2
     # via kombu
 annotated-types==0.7.0
     # via pydantic
@@ -14,19 +14,19 @@ asgiref==3.11.1
     #   django-cors-headers
 asttokens==3.0.1
     # via stack-data
-billiard==4.2.4
+billiard==4.3.2
     # via celery
-boto3==1.43.124
+boto3==1.44.13
     # via -r requirements.in
-botocore==1.43.126
+botocore==1.44.16
     # via
     #   boto3
     #   s3transfer
-celery[redis]==5.6.3
+celery[redis]==5.7.0
     # via
     #   -r requirements.in
     #   django-celery-beat
-certifi==2026.10.23
+certifi==2026.11.20
     # via
     #   -r requirements.in
     #   requests
@@ -44,7 +44,7 @@ click-didyoumean==0.3.1
     # via celery
 click-plugins==1.1.1.2
     # via celery
-click-repl==0.3.0
+click-repl==0.4.1
     # via celery
 crispy-tailwind==1.0.3
     # via -r requirements.in
@@ -102,7 +102,7 @@ django-dprog-jfu==3.0.0
     # via -r requirements.in
 django-extensions==4.1
     # via -r requirements.in
-django-ical==1.9.2
+django-ical==1.10.0
     # via -r requirements.in
 django-logentry-admin==1.2.0
     # via -r requirements.in
@@ -116,11 +116,11 @@ django-recaptcha==4.1.0
     # via -r requirements.in
 django-recurrence==1.14
     # via django-ical
-django-rosetta==0.10.3
+django-rosetta==0.10.4
     # via -r requirements.in
 django-timezone-field==7.2.1
     # via django-celery-beat
-django-unfold==0.110.1
+django-unfold==0.111.0
     # via -r requirements.in
 django-versatileimagefield==3.1
     # via -r requirements.in
@@ -130,12 +130,12 @@ djangorestframework-api-key==3.1.0
     # via -r requirements.in
 executing==2.2.1
     # via stack-data
-filelock==4.2.9
+filelock==4.3.2
     # via
     #   -r requirements.in
     #   python-discovery
     #   virtualenv
-gunicorn==26.2.0
+gunicorn==27.0.1
     # via -r requirements.in
 icalendar==7.0.3
     # via django-ical
@@ -143,7 +143,7 @@ idna==3.20
     # via
     #   -r requirements.in
     #   requests
-ipython==9.18.1
+ipython==9.19.1
     # via -r requirements.in
 ipython-pygments-lexers==1.1.1
     # via ipython
@@ -157,11 +157,11 @@ jmespath==1.1.0
     #   botocore
 jwcrypto==1.5.7
     # via django-oauth-toolkit
-kombu[redis]==5.6.2
+kombu[redis]==5.7.0
     # via celery
 lxml==6.1.3
     # via lxml-html-clean
-lxml-html-clean==0.4.6
+lxml-html-clean==0.4.7
     # via -r requirements.in
 matplotlib-inline==0.2.1
     # via ipython
@@ -192,7 +192,7 @@ prompt-toolkit==3.0.52
     #   ipython
 psutil==7.2.2
     # via ipython
-psycopg==3.3.8
+psycopg==3.3.9
     # via -r requirements.in
 ptyprocess==0.7.0
     # via pexpect
@@ -206,7 +206,7 @@ pydantic==2.13.1
     #   pydantic-settings
 pydantic-core==2.46.1
     # via pydantic
-pydantic-settings==2.16.2
+pydantic-settings==2.16.3
     # via
     #   -r requirements.in
     #   django-bootstrap-datepicker-plus
@@ -243,7 +243,7 @@ s3transfer==0.19.2
     # via boto3
 six==1.17.0
     # via python-dateutil
-sorl-thumbnail==13.4.0
+sorl-thumbnail==13.5.0
     # via -r requirements.in
 sqlparse==0.6.1
     # via
@@ -259,6 +259,7 @@ traitlets==5.14.3
     #   matplotlib-inline
 typing-extensions==4.15.0
     # via
+    #   click-repl
     #   django-bootstrap-datepicker-plus
     #   jwcrypto
     #   pydantic
@@ -273,7 +274,6 @@ tzdata==2026.1
     # via
     #   django-celery-beat
     #   icalendar
-    #   kombu
 tzlocal==5.3.1
     # via celery
 unidecode==1.4.0
@@ -289,7 +289,7 @@ vine==5.1.0
     #   amqp
     #   celery
     #   kombu
-virtualenv==21.15.5
+virtualenv==21.15.14
     # via -r requirements.in
 wcwidth==0.6.0
     # via prompt-toolkit
