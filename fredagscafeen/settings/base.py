@@ -198,6 +198,13 @@ SECRET_ADMIN_KEYS = [
         "role": "EVENT",
     },
     {
+        "key": "MATKANT_PASSWORD",
+        "description": "Matematisk Kantines webshop",
+        "username": "fredag",
+        "url": "https://webshop.matkant.dk/Users/Login",
+        "role": "EVENT",
+    },
+    {
         "key": "ZETTLE_PASSWORD",
         "description": "Zettle",
         "username": "best@fredagscafeen.dk",
