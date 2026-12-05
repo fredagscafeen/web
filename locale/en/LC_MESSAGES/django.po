@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-11 18:39+0100\n"
+"POT-Creation-Date: 2026-12-05 19:06+0100\n"
 "PO-Revision-Date: 2026-10-29 09:11+0100\n"
 "Last-Translator:   <test@post.au.dk>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -443,7 +443,7 @@ msgid "Alias"
 msgstr "Alias"
 
 #: bartenders/models.py:265 events/templates/components/event-card.html:50
-#: signage/templates/signage.html:195 web/templates/about.html:69
+#: web/templates/about.html:69
 msgid "til"
 msgstr "to"
 
@@ -613,9 +613,9 @@ msgstr "Deposit shifts per page"
 msgid "Uge"
 msgstr "Week"
 
-#: bartenders/templates/barplan.html:405 udlejning/models.py:105
-#: udlejning/models.py:159 udlejning/models.py:181 udlejning/models.py:203
-#: udlejning/models.py:225 udlejning/models.py:247
+#: bartenders/templates/barplan.html:405 udlejning/models.py:106
+#: udlejning/models.py:160 udlejning/models.py:182 udlejning/models.py:204
+#: udlejning/models.py:226 udlejning/models.py:248
 #: udlejning/templates/udlejning.html:28
 #: udlejning/templates/udlejningBoardGameCart.html:22
 #: udlejning/templates/udlejningGrill.html:22
@@ -1162,33 +1162,30 @@ msgid "Not answered"
 msgstr "Not answered"
 
 #: events/templates/components/event-card.html:55
-#: signage/templates/signage.html:200
 msgid "Fra"
 msgstr "From"
 
 #: events/templates/components/event-card.html:56
-#: signage/templates/signage.html:201
 msgid "Til"
 msgstr "To"
 
 #: events/templates/components/event-card.html:71
-#: events/templates/event.html:67 signage/templates/signage.html:216
+#: events/templates/event.html:67
 msgid "Bartender Album"
 msgstr "Bartender Album"
 
 #: events/templates/components/event-card.html:78
-#: events/templates/event.html:74 signage/templates/signage.html:223
+#: events/templates/event.html:74
 msgid "View Album"
 msgstr "View Album"
 
 #: events/templates/components/event-card.html:100
 #: events/templates/event.html:127 events/views.py:144
-#: signage/templates/signage.html:245
 msgid "Tilmeldingsfrist"
 msgstr "Registration deadline"
 
 #: events/templates/components/event-card.html:102
-#: events/templates/event.html:127 signage/templates/signage.html:247
+#: events/templates/event.html:127
 msgid "for sent"
 msgstr "too late"
 
@@ -1318,7 +1315,8 @@ msgstr "past events"
 msgid "Events"
 msgstr "Events"
 
-#: events/templates/upcoming-events.html:12 signage/templates/signage.html:172
+#: events/templates/upcoming-events.html:12 signage/templates/signage.html:159
+#: signage/templates/signage.html:251
 msgid "Upcoming events"
 msgstr "Upcoming events"
 
@@ -1367,11 +1365,11 @@ msgstr "Yes"
 msgid "No"
 msgstr "No"
 
-#: fredagscafeen/settings/base.py:485
+#: fredagscafeen/settings/base.py:492
 msgid "Danish"
 msgstr "Danish"
 
-#: fredagscafeen/settings/base.py:486
+#: fredagscafeen/settings/base.py:493
 msgid "English"
 msgstr "English"
 
@@ -1929,29 +1927,29 @@ msgstr "Breweries"
 msgid "Tilføj vare"
 msgstr "Add new item"
 
-#: items/templates/items.html:20 signage/templates/signage.html:51
+#: items/templates/items.html:20 signage/templates/signage.html:48
+#: signage/templates/signage.html:186
 msgid "Månedens Øl"
 msgstr "Beer Of The Month"
 
 #: items/templates/items.html:50 items/templates/items.html:123
-#: items/templates/items.html:239 signage/templates/signage.html:74
-#: signage/templates/signage.html:140
+#: items/templates/items.html:239 signage/templates/signage.html:208
 msgid "Glutenfri"
 msgstr "Gluten Free"
 
 #: items/templates/items.html:55 items/templates/items.html:128
-#: items/templates/items.html:244 signage/templates/signage.html:79
-#: signage/templates/signage.html:145
+#: items/templates/items.html:244 signage/templates/signage.html:213
 msgid "Alkoholfri"
 msgstr "Non-Alcoholic"
 
 #: items/templates/items.html:61 items/templates/items.html:134
-#: items/templates/items.html:250 signage/templates/signage.html:85
-#: signage/templates/signage.html:151
+#: items/templates/items.html:250 signage/templates/signage.html:76
+#: signage/templates/signage.html:135 signage/templates/signage.html:219
 msgid "NYHED"
 msgstr "NEW"
 
-#: items/templates/items.html:89 signage/templates/signage.html:106
+#: items/templates/items.html:89 signage/templates/signage.html:102
+#: signage/templates/signage.html:188
 msgid "Ugens Spotlight"
 msgstr "This Weeks Spotlight"
 
@@ -1980,7 +1978,8 @@ msgstr ""
 msgid "Køleskabe"
 msgstr "Fridges"
 
-#: items/templates/items.html:285 web/templates/base.html:86
+#: items/templates/items.html:285 signage/templates/signage.html:190
+#: signage/templates/signage.html:301 web/templates/base.html:86
 msgid "Sortiment"
 msgstr "Selection"
 
@@ -2487,33 +2486,21 @@ msgstr "Dynamic QR-codes"
 msgid "QR code is not active."
 msgstr "QR code is not active."
 
-#: signage/templates/signage.html:31 web/templates/base.html:31
+#: signage/templates/signage.html:28 web/templates/base.html:31
 msgid "Åben"
 msgstr "Open"
 
-#: signage/templates/signage.html:31 web/templates/base.html:31
+#: signage/templates/signage.html:28 web/templates/base.html:31
 msgid "hver"
 msgstr "every"
 
-#: signage/templates/signage.html:31 web/templates/base.html:31
+#: signage/templates/signage.html:28 web/templates/base.html:31
 msgid "fredag"
 msgstr "Friday"
 
-#: signage/templates/signage.html:255
-msgid "No upcoming events"
-msgstr "No upcoming events"
-
-#: signage/templates/signage.html:263
+#: signage/templates/signage.html:313
 msgid "Scan to see our entire selection"
 msgstr "Scan to see our entire selection"
-
-#: signage/templates/signage.html:293 web/templates/base.html:193
-msgid "Running version"
-msgstr "Running version"
-
-#: signage/templates/signage.html:296 web/templates/base.html:196
-msgid "Running unknown version."
-msgstr "Running unknown version."
 
 #: udlejning/admin.py:171
 msgid "Accepter"
@@ -2535,8 +2522,8 @@ msgstr "Invoice"
 msgid "Kort i baren"
 msgstr "Card in the bar"
 
-#: udlejning/models.py:18 udlejning/models.py:149 udlejning/models.py:171
-#: udlejning/models.py:193 udlejning/models.py:215 udlejning/models.py:237
+#: udlejning/models.py:18 udlejning/models.py:150 udlejning/models.py:172
+#: udlejning/models.py:194 udlejning/models.py:216 udlejning/models.py:238
 msgid "Start dato & tid"
 msgstr "Start date & time"
 
@@ -2544,8 +2531,8 @@ msgstr "Start date & time"
 msgid "Hvornår skal anlægget afhentes/stilles op?"
 msgstr "When must the kegerator be picked up/set up?"
 
-#: udlejning/models.py:24 udlejning/models.py:151 udlejning/models.py:173
-#: udlejning/models.py:195 udlejning/models.py:217 udlejning/models.py:239
+#: udlejning/models.py:24 udlejning/models.py:152 udlejning/models.py:174
+#: udlejning/models.py:196 udlejning/models.py:218 udlejning/models.py:240
 msgid "Slut dato & tid"
 msgstr "End date & time"
 
@@ -2553,8 +2540,8 @@ msgstr "End date & time"
 msgid "Hvornår skal anlægget afleveres/pilles ned?"
 msgstr "When must the kegerator be delivered/picked down?"
 
-#: udlejning/models.py:27 udlejning/models.py:153 udlejning/models.py:175
-#: udlejning/models.py:197 udlejning/models.py:219 udlejning/models.py:241
+#: udlejning/models.py:27 udlejning/models.py:154 udlejning/models.py:176
+#: udlejning/models.py:198 udlejning/models.py:220 udlejning/models.py:242
 msgid "Hvem er I?"
 msgstr "Who are you?"
 
@@ -2594,8 +2581,8 @@ msgstr "EAN number"
 msgid "Skal kun angives, hvis der skal faktureres til et EAN-nummer"
 msgstr "Must only be specified if an EAN number is to be invoiced"
 
-#: udlejning/models.py:57 udlejning/models.py:155 udlejning/models.py:177
-#: udlejning/models.py:199 udlejning/models.py:221 udlejning/models.py:243
+#: udlejning/models.py:57 udlejning/models.py:156 udlejning/models.py:178
+#: udlejning/models.py:200 udlejning/models.py:222 udlejning/models.py:244
 #: web/templates/about.html:41
 msgid "Lokation"
 msgstr "Location"
@@ -2616,8 +2603,8 @@ msgstr ""
 "What types of beer or other beverages are desired and how many kegs of each "
 "type?"
 
-#: udlejning/models.py:68 udlejning/models.py:158 udlejning/models.py:180
-#: udlejning/models.py:202 udlejning/models.py:224 udlejning/models.py:246
+#: udlejning/models.py:68 udlejning/models.py:159 udlejning/models.py:181
+#: udlejning/models.py:203 udlejning/models.py:225 udlejning/models.py:247
 msgid "Kommentarer"
 msgstr "Comments"
 
@@ -2649,76 +2636,80 @@ msgstr "Small kegerator"
 msgid "BarBaren"
 msgstr "BarBaren"
 
-#: udlejning/models.py:95
+#: udlejning/models.py:90
+msgid "BærBaren"
+msgstr "BærBaren"
+
+#: udlejning/models.py:96
 msgid "Fadølsanlæg"
 msgstr "Kegerator"
 
-#: udlejning/models.py:96
+#: udlejning/models.py:97
 msgid "Hvilket anlæg vil I låne?"
 msgstr "Which kegerator do you want to borrow?"
 
-#: udlejning/models.py:102
+#: udlejning/models.py:103
 msgid "Tilknytning"
 msgstr "Association"
 
-#: udlejning/models.py:104
+#: udlejning/models.py:105
 msgid "Faktisk forbrug"
 msgstr "Actual consumption"
 
-#: udlejning/models.py:107
+#: udlejning/models.py:108
 msgid "Send regning til"
 msgstr "Send the invoice to"
 
-#: udlejning/models.py:111
+#: udlejning/models.py:112
 msgid "Fakturanummer"
 msgstr "Invoice number"
 
-#: udlejning/models.py:118
+#: udlejning/models.py:119
 msgid "Total pris"
 msgstr "Total price"
 
-#: udlejning/models.py:121
+#: udlejning/models.py:122
 msgid "Betalingsdato"
 msgstr "Payment date"
 
-#: udlejning/models.py:126 udlejning/models.py:127 web/templates/base.html:91
+#: udlejning/models.py:127 udlejning/models.py:128 web/templates/base.html:91
 msgid "Udlejning af fadølsanlæg"
 msgstr "Rental of kegerator"
 
-#: udlejning/models.py:138
+#: udlejning/models.py:139
 msgid "Udlejningsansøgning"
 msgstr "Rental application"
 
-#: udlejning/models.py:139
+#: udlejning/models.py:140
 msgid "Udlejningsansøgninger"
 msgstr "Rental applications"
 
-#: udlejning/models.py:157 udlejning/models.py:179 udlejning/models.py:201
-#: udlejning/models.py:223 udlejning/models.py:245
+#: udlejning/models.py:158 udlejning/models.py:180 udlejning/models.py:202
+#: udlejning/models.py:224 udlejning/models.py:246
 msgid "Kontakt info"
 msgstr "Contact info"
 
-#: udlejning/models.py:162 udlejning/models.py:163 web/templates/base.html:93
+#: udlejning/models.py:163 udlejning/models.py:164 web/templates/base.html:93
 msgid "Udlejning af grill"
 msgstr "Rental of grill"
 
-#: udlejning/models.py:184 udlejning/models.py:185 web/templates/base.html:95
+#: udlejning/models.py:185 udlejning/models.py:186 web/templates/base.html:95
 msgid "Udlejning af projektor"
 msgstr "Rental of projector"
 
-#: udlejning/models.py:206
+#: udlejning/models.py:207
 msgid "Udlejning af højtaler"
 msgstr "Rental of speaker"
 
-#: udlejning/models.py:207 web/templates/base.html:94
+#: udlejning/models.py:208 web/templates/base.html:94
 msgid "Udlejning af højtalere"
 msgstr "Rental of speakers"
 
-#: udlejning/models.py:228 udlejning/models.py:229 web/templates/base.html:90
+#: udlejning/models.py:229 udlejning/models.py:230 web/templates/base.html:90
 msgid "Udlejning af brætspilsvogn"
 msgstr "Rental of board game cart"
 
-#: udlejning/models.py:250 udlejning/models.py:251 web/templates/base.html:92
+#: udlejning/models.py:251 udlejning/models.py:252 web/templates/base.html:92
 msgid "Udlejning af festtelt"
 msgstr "Rental of tent"
 
@@ -3808,6 +3799,14 @@ msgstr "Admin"
 msgid "er en fredagsbar for datalogi og IT på Aarhus Universitet."
 msgstr "is a Friday bar for computer science and IT at Aarhus University."
 
+#: web/templates/base.html:193
+msgid "Running version"
+msgstr "Running version"
+
+#: web/templates/base.html:196
+msgid "Running unknown version."
+msgstr "Running unknown version."
+
 #: web/templates/secrets_admin.html:12
 msgid "Django key"
 msgstr "Django key"
@@ -3831,6 +3830,9 @@ msgid ""
 msgstr ""
 "Login mail sent: Press the link in your received email to log in. Also "
 "remember to check your spam folder."
+
+#~ msgid "No upcoming events"
+#~ msgstr "No upcoming events"
 
 #~ msgid "Fredagscaféen har i tidens løb haft "
 #~ msgstr "Fredagscaféen has over time had "

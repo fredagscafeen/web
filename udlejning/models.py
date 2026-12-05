@@ -87,6 +87,7 @@ class Udlejning(UdlejningCommon):
     SYSTEM_CHOICES = (
         ("small", _("Lille anlæg")),
         ("barbaren", _("BarBaren")),
+        ("baerbaren", _("BærBaren")),
     )
 
     draftBeerSystem = models.CharField(
