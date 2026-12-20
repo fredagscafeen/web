@@ -10,5 +10,5 @@ def delete_old_items_no_longer_in_stock():
     return Item.objects.filter(
         inStock=False,
         lastModified__lt=timezone.now()
-        - timezone.timedelta(weeks=config.WEEKS_TO_KEEP_NOT_IN_STOCK_ITEMS),
+        - timezone.timedelta(weeks=config.WEEKS_TO_KEEP_ITEMS_NO_LONGER_IN_STOCK),
     ).delete()
