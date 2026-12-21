@@ -131,6 +131,11 @@ CONSTANCE_CONFIG = {
         "Skal kontortider vises?",
         bool,
     ),
+    "WEEKS_TO_KEEP_ITEMS_NO_LONGER_IN_STOCK": (
+        8,
+        "Hvor mange uger skal varer som ikke længere er på lager gemmes?",
+        int,
+    ),
 }
 
 SECRET_ADMIN_KEYS = [

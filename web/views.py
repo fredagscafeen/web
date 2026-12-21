@@ -121,7 +121,7 @@ class About(TemplateView):
         context["showOfficeHours"] = config.SHOW_OFFICE_HOURS
 
         context["num_bartenders"] = Bartender.objects.count()
-        context["num_beers"] = Item.objects.count()
+        context["num_items"] = Item.objects.filter(inStock=True).count()
 
         now = timezone.now()
         bartenders_by_shift_count = Bartender.objects.annotate(
