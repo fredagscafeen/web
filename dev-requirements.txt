@@ -10,7 +10,7 @@ distlib==0.4.4
     # via
     #   -c requirements.txt
     #   virtualenv
-filelock==4.3.2
+filelock==4.7.0
     # via
     #   -c requirements.txt
     #   python-discovery
@@ -29,13 +29,13 @@ platformdirs==4.9.6
     #   virtualenv
 pre-commit==4.7.0
     # via -r dev-requirements.in
-python-discovery==1.9.0
+python-discovery==1.9.16
     # via
     #   -c requirements.txt
     #   virtualenv
 pyyaml==6.0.3
     # via pre-commit
-virtualenv==21.15.14
+virtualenv==21.19.0
     # via
     #   -c requirements.txt
     #   pre-commit
